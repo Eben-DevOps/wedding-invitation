@@ -20,11 +20,10 @@ const App = () => (
             {/* Main Home Route */}
             <Route path="/" element={<Index />} />
             
-            {/* FIXED: Add these routes so they don't go to 404 */}
-            {/* They all point to <Index /> which handles the scrolling */}
-            <Route path="/gifts" element={<Index />} />
-            <Route path="/rsvp" element={<Index />} />
-            <Route path="/details" element={<Index />} />
+            {/* Short links that scroll to a section (old /rsvp and /travel links still work) */}
+            {["details", "gallery", "gifts", "contact", "dress-code", "rsvp", "travel"].map((p) => (
+              <Route key={p} path={`/${p}`} element={<Index />} />
+            ))}
             
             {/* Catch-all for actual 404s */}
             <Route path="*" element={<NotFound />} />

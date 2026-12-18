@@ -2,97 +2,100 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ─────────────────────────────────────────────────────────────────────────────
+   Dreamy theme
+   Light  = ivory, blush & rose-gold morning
+   Dark   = twilight plum, starlight & champagne gold
+   ───────────────────────────────────────────────────────────────────────────── */
+
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 5%;
+    --background: 30 50% 97%;
+    --foreground: 340 35% 20%;
 
-    --card: 0 0% 98%;
-    --card-foreground: 0 0% 5%;
+    --card: 0 0% 100%;
+    --card-foreground: 340 35% 20%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 5%;
+    --popover: 30 60% 98%;
+    --popover-foreground: 340 35% 20%;
 
-    --primary: 0 0% 5%;
-    --primary-foreground: 0 0% 98%;
+    --primary: 14 48% 54%;
+    --primary-foreground: 30 60% 98%;
 
-    --secondary: 0 0% 96%;
-    --secondary-foreground: 0 0% 10%;
+    --secondary: 345 60% 94%;
+    --secondary-foreground: 340 35% 20%;
 
-    --muted: 0 0% 94%;
-    --muted-foreground: 0 0% 40%;
+    --muted: 340 40% 94%;
+    --muted-foreground: 340 14% 42%;
 
-    --accent: 0 0% 92%;
-    --accent-foreground: 0 0% 10%;
+    --accent: 345 70% 92%;
+    --accent-foreground: 340 35% 20%;
 
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 72% 55%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 0 0% 88%;
-    --input: 0 0% 88%;
-    --ring: 0 0% 5%;
+    --border: 340 30% 88%;
+    --input: 340 30% 88%;
+    --ring: 14 48% 54%;
 
-    --radius: 0.5rem;
+    --radius: 1rem;
 
-    /* Epic wedding tokens */
-    --wedding-glow: 0 0% 50%;
-    --wedding-shimmer: 45 10% 90%;
-    
-    /* Epic gradients */
-    --gradient-hero: radial-gradient(ellipse 80% 50% at 50% -20%, hsl(0 0% 90%) 0%, hsl(0 0% 100%) 100%);
-    --gradient-radial: radial-gradient(circle at center, hsl(0 0% 95%) 0%, hsl(0 0% 100%) 70%);
-    --gradient-section: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(0 0% 97%) 50%, hsl(0 0% 100%) 100%);
-    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.9) 0%, hsl(0 0% 100% / 0.6) 100%);
-    
-    /* Epic shadows */
-    --shadow-epic: 0 25px 80px -20px hsl(0 0% 0% / 0.15), 0 10px 30px -10px hsl(0 0% 0% / 0.1);
-    --shadow-glow: 0 0 60px -10px hsl(0 0% 0% / 0.1);
-    --shadow-text: 0 2px 20px hsl(0 0% 0% / 0.1);
+    /* Dreamy accents */
+    --gold: 36 55% 52%;
+    --gold-soft: 38 60% 70%;
+    --blush: 345 75% 86%;
+    --lilac: 280 45% 88%;
+    --peach: 22 85% 88%;
+    --glow-opacity: 0.55;
+
+    --gradient-hero: radial-gradient(ellipse 90% 60% at 50% -10%, hsl(345 70% 93%) 0%, hsl(30 50% 97%) 70%);
+    --glass-bg: hsl(0 0% 100% / 0.55);
+    --glass-border: hsl(340 40% 85% / 0.7);
+    --shadow-dreamy: 0 20px 60px -20px hsl(340 45% 45% / 0.25), 0 8px 24px -12px hsl(14 48% 54% / 0.15);
+    --shadow-text: 0 2px 24px hsl(345 70% 80% / 0.6);
   }
 
   .dark {
-    --background: 0 0% 3%;
-    --foreground: 0 0% 98%;
+    --background: 330 38% 8%;
+    --foreground: 30 45% 94%;
 
-    --card: 0 0% 6%;
-    --card-foreground: 0 0% 98%;
+    --card: 330 32% 12%;
+    --card-foreground: 30 45% 94%;
 
-    --popover: 0 0% 6%;
-    --popover-foreground: 0 0% 98%;
+    --popover: 330 34% 11%;
+    --popover-foreground: 30 45% 94%;
 
-    --primary: 0 0% 98%;
-    --primary-foreground: 0 0% 5%;
+    --primary: 38 60% 74%;
+    --primary-foreground: 330 38% 10%;
 
-    --secondary: 0 0% 10%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 330 30% 16%;
+    --secondary-foreground: 30 45% 94%;
 
-    --muted: 0 0% 12%;
-    --muted-foreground: 0 0% 55%;
+    --muted: 330 26% 16%;
+    --muted-foreground: 330 18% 72%;
 
-    --accent: 0 0% 15%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 330 30% 20%;
+    --accent-foreground: 30 45% 94%;
 
-    --destructive: 0 62.8% 50%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive: 8 80% 62%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 0 0% 98%;
+    --border: 330 24% 22%;
+    --input: 330 24% 22%;
+    --ring: 38 60% 74%;
 
-    /* Epic wedding tokens - dark mode */
-    --wedding-glow: 0 0% 70%;
-    --wedding-shimmer: 45 5% 20%;
-    
-    /* Epic gradients - dark mode */
-    --gradient-hero: radial-gradient(ellipse 80% 50% at 50% -20%, hsl(0 0% 15%) 0%, hsl(0 0% 3%) 100%);
-    --gradient-radial: radial-gradient(circle at center, hsl(0 0% 8%) 0%, hsl(0 0% 3%) 70%);
-    --gradient-section: linear-gradient(180deg, hsl(0 0% 3%) 0%, hsl(0 0% 6%) 50%, hsl(0 0% 3%) 100%);
-    --gradient-glass: linear-gradient(135deg, hsl(0 0% 10% / 0.9) 0%, hsl(0 0% 5% / 0.6) 100%);
-    
-    /* Epic shadows - dark mode */
-    --shadow-epic: 0 25px 80px -20px hsl(0 0% 0% / 0.5), 0 10px 30px -10px hsl(0 0% 0% / 0.4);
-    --shadow-glow: 0 0 80px -10px hsl(0 0% 100% / 0.05);
-    --shadow-text: 0 2px 30px hsl(0 0% 100% / 0.1);
+    --gold: 38 60% 70%;
+    --gold-soft: 40 65% 80%;
+    --blush: 335 55% 38%;
+    --lilac: 275 40% 32%;
+    --peach: 18 55% 35%;
+    --glow-opacity: 0.45;
+
+    --gradient-hero: radial-gradient(ellipse 90% 60% at 50% -10%, hsl(330 40% 20%) 0%, hsl(330 38% 8%) 70%);
+    --glass-bg: hsl(330 30% 14% / 0.45);
+    --glass-border: hsl(38 50% 75% / 0.14);
+    --shadow-dreamy: 0 24px 70px -20px hsl(330 80% 2% / 0.7), 0 0 50px -20px hsl(38 60% 70% / 0.15);
+    --shadow-text: 0 2px 30px hsl(38 60% 70% / 0.25);
   }
 }
 
@@ -101,9 +104,14 @@
     @apply border-border;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply bg-background text-foreground antialiased overflow-x-hidden;
     font-family: 'Inter', sans-serif;
+    transition: background-color 0.7s ease, color 0.7s ease;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -111,97 +119,108 @@
   }
 
   ::selection {
-    background: hsl(var(--foreground));
-    color: hsl(var(--background));
+    background: hsl(var(--blush));
+    color: hsl(var(--foreground));
   }
 }
 
 @layer components {
-  .text-display {
-    font-family: 'Playfair Display', serif;
-    @apply tracking-tight;
-  }
-
-  .text-body {
-    font-family: 'Inter', sans-serif;
-    @apply tracking-normal;
-  }
-
   .wedding-container {
     @apply max-w-7xl mx-auto px-6 md:px-8 lg:px-12;
   }
 
-  .wedding-section {
-    @apply py-24 md:py-40 relative overflow-hidden;
+  /* Frosted glass card */
+  .dreamy-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-dreamy);
+    @apply rounded-3xl backdrop-blur-xl;
   }
 
-  .wedding-divider {
-    @apply w-24 h-px bg-gradient-to-r from-transparent via-foreground/30 to-transparent mx-auto;
-  }
-
-  .wedding-button {
-    @apply inline-flex items-center justify-center px-10 py-5 text-sm font-medium tracking-[0.2em] uppercase transition-all duration-700 border-2 border-foreground bg-transparent text-foreground hover:bg-foreground hover:text-background relative overflow-hidden;
-  }
-
-  .wedding-button::before {
-    content: '';
-    @apply absolute inset-0 bg-foreground translate-y-full transition-transform duration-500;
-  }
-
-  .wedding-button:hover::before {
-    @apply translate-y-0;
-  }
-
-  .wedding-button-filled {
-    @apply inline-flex items-center justify-center px-10 py-5 text-sm font-medium tracking-[0.2em] uppercase transition-all duration-700 bg-foreground text-background hover:bg-transparent hover:text-foreground border-2 border-foreground relative overflow-hidden;
-  }
-
-  .wedding-input {
-    @apply w-full px-5 py-5 bg-transparent border-2 border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-foreground transition-all duration-500 text-sm tracking-wide;
-  }
-
-  .wedding-label {
-    @apply text-xs uppercase tracking-[0.25em] text-muted-foreground mb-3 block font-medium;
-  }
-
+  /* Same look, used by older components */
   .glass-card {
-    background: var(--gradient-glass);
-    @apply backdrop-blur-xl border border-foreground/10 rounded-sm;
-    box-shadow: var(--shadow-epic);
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-dreamy);
+    @apply backdrop-blur-xl;
   }
 
   .epic-text {
     text-shadow: var(--shadow-text);
   }
 
-  .shimmer {
+  /* Small spaced-out label above section titles */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-[11px] tracking-[0.45em] uppercase font-medium;
+    color: hsl(var(--gold));
+  }
+
+  /* Elegant gold/rose gradient text with a slow shimmer */
+  .text-dreamy {
     background: linear-gradient(
-      90deg,
-      hsl(var(--foreground) / 0) 0%,
-      hsl(var(--foreground) / 0.1) 50%,
-      hsl(var(--foreground) / 0) 100%
+      100deg,
+      hsl(var(--foreground)) 0%,
+      hsl(var(--gold)) 35%,
+      hsl(var(--foreground)) 55%,
+      hsl(var(--gold)) 80%,
+      hsl(var(--foreground)) 100%
     );
-    background-size: 200% 100%;
-    animation: shimmer 3s ease-in-out infinite;
+    background-size: 250% 100%;
+    /* room so descenders (g, y) aren't clipped by background-clip */
+    padding: 0 0.04em 0.14em;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: text-shimmer 12s ease-in-out infinite;
+  }
+
+  .font-script {
+    font-family: 'Great Vibes', cursive;
+    @apply font-normal tracking-normal;
+  }
+
+  /* Hairline divider with a soft gold centre */
+  .dreamy-divider {
+    @apply h-px w-32 mx-auto;
+    background: linear-gradient(90deg, transparent, hsl(var(--gold) / 0.7), transparent);
+  }
+
+  /* Pill-style soft button */
+  .dreamy-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-xs font-semibold tracking-[0.2em] uppercase transition-all duration-500;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    color: hsl(var(--foreground));
+  }
+  .dreamy-button:hover {
+    border-color: hsl(var(--gold) / 0.6);
+    box-shadow: 0 0 30px -6px hsl(var(--gold) / 0.45);
   }
 }
 
 @layer utilities {
-  @keyframes shimmer {
-    0% { background-position: -200% 0; }
-    100% { background-position: 200% 0; }
+  @keyframes text-shimmer {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
   }
 
-  @keyframes float {
-    0%, 100% { transform: translateY(0) rotate(0deg); }
-    25% { transform: translateY(-20px) rotate(2deg); }
-    50% { transform: translateY(-10px) rotate(0deg); }
-    75% { transform: translateY(-25px) rotate(-2deg); }
+  @keyframes aurora-drift {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    33%  { transform: translate3d(6vw, -4vh, 0) scale(1.08); }
+    66%  { transform: translate3d(-5vw, 5vh, 0) scale(0.95); }
+    100% { transform: translate3d(0, 0, 0) scale(1); }
   }
 
-  @keyframes pulse-glow {
-    0%, 100% { opacity: 0.3; transform: scale(1); }
-    50% { opacity: 0.6; transform: scale(1.05); }
+  @keyframes twinkle {
+    0%, 100% { opacity: 0; transform: scale(0.6); }
+    50% { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes float-up {
+    0%   { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+    10%  { opacity: 1; }
+    90%  { opacity: 1; }
+    100% { transform: translate3d(40px, -110vh, 0) rotate(240deg); opacity: 0; }
   }
 
   @keyframes spin-slow {
@@ -209,28 +228,17 @@
     to { transform: rotate(360deg); }
   }
 
-  @keyframes draw-line {
-    from { stroke-dashoffset: 1000; }
-    to { stroke-dashoffset: 0; }
-  }
-
-  @keyframes particle-float {
-    0%, 100% { 
-      transform: translateY(0) translateX(0) scale(1);
-      opacity: 0;
-    }
-    10% { opacity: 1; }
-    90% { opacity: 1; }
-    100% { 
-      transform: translateY(-100vh) translateX(20px) scale(0.5);
-      opacity: 0;
-    }
-  }
-
-  .animate-float { animation: float 8s ease-in-out infinite; }
-  .animate-float-delay { animation: float 8s ease-in-out 2s infinite; }
-  .animate-float-slow { animation: float 12s ease-in-out infinite; }
-  .animate-pulse-glow { animation: pulse-glow 4s ease-in-out infinite; }
+  .animate-aurora { animation: aurora-drift 28s ease-in-out infinite; }
+  .animate-twinkle { animation: twinkle 4s ease-in-out infinite; }
+  .animate-float-up { animation: float-up linear infinite; }
   .animate-spin-slow { animation: spin-slow 30s linear infinite; }
-  .animate-particle { animation: particle-float 15s ease-in-out infinite; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-aurora,
+    .animate-twinkle,
+    .animate-float-up,
+    .text-dreamy {
+      animation: none !important;
+    }
+  }
 }

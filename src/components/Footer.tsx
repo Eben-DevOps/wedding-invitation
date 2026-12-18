@@ -8,7 +8,7 @@ export const Footer = () => {
   const isInView = useInView(ref, { once: true, margin: "-50px" });
 
   return (
-    <footer ref={ref} className="py-6 border-t border-white/5 overflow-hidden bg-background">
+    <footer ref={ref} className="relative z-10 py-8 border-t border-[color:var(--glass-border)] overflow-hidden bg-background/70 backdrop-blur-md">
       <motion.div
         initial={{ opacity: 0 }}
         animate={isInView ? { opacity: 1 } : {}}
@@ -27,8 +27,8 @@ export const Footer = () => {
         >
           {/* Content Block (Repeated multiple times to fill width) */}
           {[...Array(4)].map((_, i) => (
-            <div key={i} className="flex items-center gap-12 md:gap-24 opacity-50">
-              <span className="font-display text-4xl md:text-6xl text-foreground">
+            <div key={i} className="flex items-center gap-12 md:gap-24 opacity-70">
+              <span className="font-script text-5xl md:text-7xl text-foreground">
                 {config.partner1} {config.conjunction} {config.partner2}
               </span>
 
@@ -41,7 +41,7 @@ export const Footer = () => {
               </span>
 
               <div className="flex items-center gap-2 text-muted-foreground">
-                <Heart className="w-4 h-4 fill-current" />
+                <Heart className="w-4 h-4 fill-current" style={{ color: "hsl(var(--gold))" }} />
               </div>
 
               <span className="font-display text-4xl md:text-6xl text-foreground/50">

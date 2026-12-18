@@ -21,7 +21,7 @@ export const ColorOfDay = () => {
         <motion.div
           animate={{ rotate: 360 }}
           transition={{ duration: 120, repeat: Infinity, ease: "linear" }}
-          className="absolute top-1/4 -left-1/4 w-[600px] h-[600px] border border-[#C4849A]/10 rounded-full"
+          className="absolute top-1/4 -left-1/4 w-[600px] h-[600px] border border-[#D8BF8C]/10 rounded-full"
         />
         <motion.div
           animate={{ rotate: -360 }}
@@ -38,17 +38,17 @@ export const ColorOfDay = () => {
           transition={{ duration: 1 }}
           className="text-center mb-12 md:mb-16"
         >
-          <motion.span className="inline-block text-xs tracking-[0.4em] uppercase text-muted-foreground mb-3">
+          <motion.span className="eyebrow mb-3">
             ✦ Dress Code ✦
           </motion.span>
-          <h2 className="font-display text-5xl md:text-6xl lg:text-8xl mb-4 epic-text tracking-tight">
+          <h2 className="font-display text-5xl md:text-6xl lg:text-8xl mt-2 mb-5 text-dreamy epic-text tracking-tight">
             Color of the Day
           </h2>
           <motion.div
             initial={{ scaleX: 0 }}
             animate={isInView ? { scaleX: 1 } : {}}
             transition={{ duration: 1.2, delay: 0.4 }}
-            className="h-px w-24 mx-auto bg-foreground/20"
+            className="dreamy-divider"
           />
           <p className="mt-6 text-sm md:text-base text-muted-foreground max-w-lg mx-auto">
             We invite you to join us dressed in either of these elegant colors
@@ -56,7 +56,7 @@ export const ColorOfDay = () => {
 
           {/* Disclaimer */}
           {config.colorOfDayDisclaimer && (
-            <p className="mt-4 text-sm md:text-base text-red-400 max-w-lg mx-auto italic">
+            <p className="mt-4 text-sm md:text-base text-rose-600 dark:text-rose-300 max-w-lg mx-auto italic">
               {config.colorOfDayDisclaimer}
             </p>
           )}
@@ -77,8 +77,8 @@ export const ColorOfDay = () => {
               whileTap={{ scale: 0.95 }}
               className={`group relative flex flex-col items-center gap-3 p-4 rounded-2xl transition-all duration-500 ${
                 activeColor === index
-                  ? "bg-white/10 backdrop-blur-md border border-white/20"
-                  : "hover:bg-white/5"
+                  ? "dreamy-card !rounded-2xl"
+                  : "border border-transparent hover:bg-foreground/5"
               }`}
             >
               {/* Color circle */}
@@ -88,7 +88,7 @@ export const ColorOfDay = () => {
                     ? `ring-2 ring-offset-4 ring-offset-background ${
                         color.hex === "#FFFFFF"
                           ? "ring-gray-400"
-                          : "ring-[#C4849A]"
+                          : "ring-[#D8BF8C]"
                       }`
                     : ""
                 }`}
@@ -115,7 +115,7 @@ export const ColorOfDay = () => {
               {/* Color info */}
               <div className="text-center">
                 <p className="font-display text-lg md:text-xl">{color.name}</p>
-                <p className="text-[10px] tracking-widest uppercase text-muted-foreground/60">
+                <p className="text-[10px] tracking-widest uppercase text-muted-foreground">
                   {color.hex}
                 </p>
               </div>
@@ -139,7 +139,7 @@ export const ColorOfDay = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 className="relative group"
               >
-                <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm">
+                <div className="relative overflow-hidden dreamy-card !rounded-3xl p-1.5">
                   {/* Gradient overlay */}
                   <div
                     className="absolute inset-0 opacity-20 mix-blend-overlay z-10 pointer-events-none"
@@ -152,15 +152,15 @@ export const ColorOfDay = () => {
                   <img
                     src={image.src}
                     alt={image.alt}
-                    loading="eager"
-                    className="w-full aspect-[3/4] object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                    loading="lazy"
+                    className="w-full aspect-[3/4] object-cover object-top rounded-[1.25rem] transition-transform duration-700 group-hover:scale-105"
                   />
 
                   {/* Decorative corners */}
-                  <div className="absolute top-3 left-3 w-6 h-6 border-l-2 border-t-2 border-white/30 rounded-tl-lg" />
-                  <div className="absolute top-3 right-3 w-6 h-6 border-r-2 border-t-2 border-white/30 rounded-tr-lg" />
-                  <div className="absolute bottom-3 left-3 w-6 h-6 border-l-2 border-b-2 border-white/30 rounded-bl-lg" />
-                  <div className="absolute bottom-3 right-3 w-6 h-6 border-r-2 border-b-2 border-white/30 rounded-br-lg" />
+                  <div className="absolute top-3 left-3 w-6 h-6 border-l-2 border-t-2 border-[hsl(var(--gold)/0.6)] rounded-tl-lg" />
+                  <div className="absolute top-3 right-3 w-6 h-6 border-r-2 border-t-2 border-[hsl(var(--gold)/0.6)] rounded-tr-lg" />
+                  <div className="absolute bottom-3 left-3 w-6 h-6 border-l-2 border-b-2 border-[hsl(var(--gold)/0.6)] rounded-bl-lg" />
+                  <div className="absolute bottom-3 right-3 w-6 h-6 border-r-2 border-b-2 border-[hsl(var(--gold)/0.6)] rounded-br-lg" />
                 </div>
               </motion.div>
             ))}
@@ -185,7 +185,7 @@ export const ColorOfDay = () => {
           transition={{ duration: 1, delay: 0.8 }}
           className="text-center mt-12"
         >
-          <div className="inline-flex items-center gap-8 px-6 py-3 bg-white/5 border border-white/10 rounded-full backdrop-blur-sm">
+          <div className="inline-flex items-center gap-8 px-6 py-3 dreamy-card !rounded-full">
             {colors.map((color, index) => (
               <div key={color.name} className="flex items-center gap-2">
                 {index > 0 && (

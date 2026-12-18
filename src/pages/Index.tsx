@@ -1,52 +1,52 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
-import { ThemeToggle } from "@/components/ThemeToggle";
 import { Navigation } from "@/components/Navigation";
 import { Hero } from "@/components/Hero";
 import { EventDetails } from "@/components/EventDetails";
+import { Gallery } from "@/components/Gallery";
 import { ColorOfDay } from "@/components/ColorOfDay";
 import { GiftRegistry } from "@/components/GiftRegistry";
-import { RSVPForm } from "@/components/RSVPForm";
-import { TravelGuide } from "@/components/TravelGuide"; 
+import { Enquiries } from "@/components/Enquiries";
 import { Footer } from "@/components/Footer";
 import { MusicPlayer } from "@/components/MusicPlayer";
+import { DreamyBackground } from "@/components/DreamyBackground";
+
+// Short links like /gifts or /gallery scroll straight to that section.
+// Old /rsvp and /travel links (from earlier invites) land on the details/contact sections.
+const sectionMap: Record<string, string> = {
+  details: "details",
+  gallery: "gallery",
+  gifts: "gifts",
+  contact: "contact",
+  "dress-code": "dress-code",
+  rsvp: "details",
+  travel: "contact",
+};
 
 const Index = () => {
   const location = useLocation();
 
   useEffect(() => {
-    const path = location.pathname.substring(1);
-    const sectionMap: Record<string, string> = {
-      "rsvp": "rsvp",
-      "gifts": "gifts",
-      "details": "details",
-      "travel": "travel" 
-    };
-
-    const targetId = sectionMap[path] || path;
-
-    if (targetId) {
-      setTimeout(() => {
-        const element = document.getElementById(targetId);
-        if (element) {
-          element.scrollIntoView({ behavior: "smooth" });
-        }
-      }, 100);
-    }
+    const targetId = sectionMap[location.pathname.substring(1)];
+    if (!targetId) return;
+    const t = setTimeout(() => {
+      document.getElementById(targetId)?.scrollIntoView({ behavior: "smooth" });
+    }, 300);
+    return () => clearTimeout(t);
   }, [location]);
 
   return (
-    <div className="min-h-screen bg-background text-foreground overflow-x-hidden transition-colors duration-500">
-      <ThemeToggle />
+    <div className="relative min-h-screen bg-background text-foreground overflow-x-hidden transition-colors duration-700">
+      <DreamyBackground />
       <Navigation />
       <MusicPlayer />
-      <main>
+      <main className="relative z-10">
         <Hero />
         <EventDetails />
-        <GiftRegistry />
-        <RSVPForm />
+        <Gallery />
         <ColorOfDay />
-        <TravelGuide />
+        <GiftRegistry />
+        <Enquiries />
       </main>
       <Footer />
     </div>

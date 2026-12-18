@@ -23,9 +23,9 @@ const ThankYou = () => (
       animate={{ scale: [1, 1.15, 1] }}
       transition={{ duration: 2.5, repeat: Infinity, ease: "easeInOut" }}
     >
-      <Heart className="w-8 h-8 fill-current text-foreground/60" />
+      <Heart className="w-8 h-8 fill-current" style={{ color: "hsl(var(--gold))" }} />
     </motion.div>
-    <p className="font-display text-3xl md:text-5xl lg:text-6xl tracking-tight text-foreground">
+    <p className="font-display text-3xl md:text-5xl lg:text-6xl tracking-tight text-dreamy">
       {config.postWeddingHeadline}
     </p>
     <p className="text-xs md:text-sm tracking-[0.3em] uppercase text-muted-foreground/70 font-light">
@@ -94,10 +94,10 @@ export const Countdown = () => {
           <motion.div
             animate={{ opacity: [0.3, 0.5, 0.3] }}
             transition={{ duration: 3, repeat: Infinity, delay: index * 0.5 }}
-            className="absolute inset-0 bg-foreground/5 blur-2xl rounded-full scale-150"
+            className="absolute inset-0 blur-2xl rounded-full scale-150" style={{ background: "hsl(var(--gold-soft) / 0.25)" }}
           />
 
-          <div className="relative glass-card p-4 md:p-6 lg:p-8 min-w-[70px] md:min-w-[100px] lg:min-w-[130px] border border-white/10 rounded-xl bg-white/5 backdrop-blur-md shadow-xl">
+          <div className="relative dreamy-card !rounded-2xl p-4 md:p-6 lg:p-8 min-w-[70px] md:min-w-[100px] lg:min-w-[130px]">
             <div className="relative overflow-hidden">
               <AnimatePresence mode="popLayout">
                 <motion.span
@@ -106,7 +106,7 @@ export const Countdown = () => {
                   animate={{ y: 0, opacity: 1, filter: "blur(0px)" }}
                   exit={{ y: -20, opacity: 0, filter: "blur(5px)" }}
                   transition={{ duration: 0.4, type: "spring", stiffness: 200, damping: 20 }}
-                  className="block font-display text-4xl md:text-6xl lg:text-7xl font-light epic-text text-foreground"
+                  className="block font-display text-4xl md:text-6xl lg:text-7xl font-light text-dreamy"
                 >
                   {unit.value.toString().padStart(2, "0")}
                 </motion.span>
@@ -117,10 +117,10 @@ export const Countdown = () => {
               {unit.label}
             </span>
 
-            <div className="absolute top-0 left-0 w-2 h-2 border-l border-t border-foreground/30" />
-            <div className="absolute top-0 right-0 w-2 h-2 border-r border-t border-foreground/30" />
-            <div className="absolute bottom-0 left-0 w-2 h-2 border-l border-b border-foreground/30" />
-            <div className="absolute bottom-0 right-0 w-2 h-2 border-r border-b border-foreground/30" />
+            <div className="absolute top-2 left-2 w-2 h-2 border-l border-t border-[hsl(var(--gold)/0.6)]" />
+            <div className="absolute top-2 right-2 w-2 h-2 border-r border-t border-[hsl(var(--gold)/0.6)]" />
+            <div className="absolute bottom-2 left-2 w-2 h-2 border-l border-b border-[hsl(var(--gold)/0.6)]" />
+            <div className="absolute bottom-2 right-2 w-2 h-2 border-r border-b border-[hsl(var(--gold)/0.6)]" />
           </div>
 
           {index < timeUnits.length - 1 && (
@@ -128,12 +128,12 @@ export const Countdown = () => {
               <motion.div
                 animate={{ opacity: [0.4, 1, 0.4] }}
                 transition={{ duration: 2, repeat: Infinity }}
-                className="w-1 h-1 rounded-full bg-current"
+                className="w-1 h-1 rounded-full" style={{ background: "hsl(var(--gold))" }}
               />
               <motion.div
                 animate={{ opacity: [0.4, 1, 0.4] }}
                 transition={{ duration: 2, repeat: Infinity, delay: 1 }}
-                className="w-1 h-1 rounded-full bg-current"
+                className="w-1 h-1 rounded-full" style={{ background: "hsl(var(--gold))" }}
               />
             </div>
           )}

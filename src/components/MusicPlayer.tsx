@@ -44,7 +44,7 @@ const MusicPlayerInner = () => {
 
   return (
     <>
-      <audio ref={audioRef} src={config.musicSrc} loop preload="auto" />
+      <audio ref={audioRef} src={config.musicSrc} loop preload="none" />
 
       <motion.button
         initial={{ opacity: 0, scale: 0.8 }}

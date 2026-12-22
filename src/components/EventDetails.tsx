@@ -74,16 +74,8 @@ export const EventDetails = () => {
       className="relative py-20 md:py-28 overflow-hidden scroll-mt-20 md:scroll-mt-28"
     >
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <motion.div
-          animate={{ rotate: 360 }}
-          transition={{ duration: 60, repeat: Infinity, ease: "linear" }}
-          className="absolute -top-1/2 -right-1/4 w-[1000px] h-[1000px] border border-[hsl(var(--gold)/0.15)] rounded-full"
-        />
-        <motion.div
-          animate={{ rotate: -360 }}
-          transition={{ duration: 80, repeat: Infinity, ease: "linear" }}
-          className="absolute -bottom-1/2 -left-1/4 w-[800px] h-[800px] border border-[hsl(var(--gold)/0.15)] rounded-full"
-        />
+        <div className="absolute -top-1/2 -right-1/4 w-[1000px] h-[1000px] border border-[hsl(var(--gold)/0.15)] rounded-full" />
+        <div className="absolute -bottom-1/2 -left-1/4 w-[800px] h-[800px] border border-[hsl(var(--gold)/0.15)] rounded-full" />
       </div>
 
       <div className="container mx-auto px-4 relative z-10">

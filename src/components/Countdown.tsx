@@ -91,20 +91,15 @@ export const Countdown = () => {
           transition={{ duration: 0.8, delay: 0.2 + index * 0.1, type: "spring" }}
           className="relative text-center group"
         >
-          <motion.div
-            animate={{ opacity: [0.3, 0.5, 0.3] }}
-            transition={{ duration: 3, repeat: Infinity, delay: index * 0.5 }}
-            className="absolute inset-0 blur-2xl rounded-full scale-150" style={{ background: "hsl(var(--gold-soft) / 0.25)" }}
-          />
 
           <div className="relative dreamy-card !rounded-2xl p-4 md:p-6 lg:p-8 min-w-[70px] md:min-w-[100px] lg:min-w-[130px]">
             <div className="relative overflow-hidden">
               <AnimatePresence mode="popLayout">
                 <motion.span
                   key={unit.value}
-                  initial={{ y: 20, opacity: 0, filter: "blur(5px)" }}
-                  animate={{ y: 0, opacity: 1, filter: "blur(0px)" }}
-                  exit={{ y: -20, opacity: 0, filter: "blur(5px)" }}
+                  initial={{ y: 20, opacity: 0 }}
+                  animate={{ y: 0, opacity: 1 }}
+                  exit={{ y: -20, opacity: 0 }}
                   transition={{ duration: 0.4, type: "spring", stiffness: 200, damping: 20 }}
                   className="block font-display text-4xl md:text-6xl lg:text-7xl font-light text-dreamy"
                 >

@@ -32,7 +32,7 @@ export const Hero = () => {
         className="absolute left-1/2 top-[38%] -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] max-w-[900px] max-h-[900px] rounded-full pointer-events-none"
       >
         <div
-          className="w-full h-full rounded-full blur-[90px]"
+          className="w-full h-full rounded-full"
           style={{ background: "radial-gradient(circle, hsl(var(--gold-soft) / 0.35), transparent 65%)" }}
         />
       </motion.div>
@@ -65,8 +65,8 @@ export const Hero = () => {
 
         <motion.div style={{ y: textY }} className="relative w-full flex flex-col items-center justify-center py-2 md:py-6">
           <motion.h1
-            initial={{ opacity: 0, y: 30, filter: "blur(12px)" }}
-            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
             className="font-display text-[4.2rem] sm:text-[5.5rem] md:text-[8rem] lg:text-[10.5rem] leading-[0.9] tracking-tight text-dreamy epic-text"
           >
@@ -84,8 +84,8 @@ export const Hero = () => {
           </motion.div>
 
           <motion.h1
-            initial={{ opacity: 0, y: 30, filter: "blur(12px)" }}
-            animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="font-display text-[4.2rem] sm:text-[5.5rem] md:text-[8rem] lg:text-[10.5rem] leading-[0.95] tracking-tight text-dreamy epic-text"
           >

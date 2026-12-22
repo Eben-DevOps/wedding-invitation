@@ -54,11 +54,11 @@ export const Hero = () => {
           </div>
           <p className="text-xs md:text-sm tracking-[0.2em] uppercase text-muted-foreground font-light leading-relaxed">
             <motion.span initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.4 }} className="inline-block">
-              With consent from both families,
+              With the consent of our families,
             </motion.span>
             <br />
             <motion.span initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.6 }} className="inline-block">
-              we joyfully invite you to celebrate the union of our children
+              we joyfully invite you to be a witness to our union.
             </motion.span>
           </p>
         </motion.div>

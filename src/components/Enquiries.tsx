@@ -42,14 +42,14 @@ export const Enquiries = () => {
             <div className={`mt-10 grid gap-5 ${contacts.length > 1 ? "sm:grid-cols-2" : "max-w-sm mx-auto"}`}>
               {contacts.map((c) => (
                 <div
-                  key={c.name}
+                  key={c.phone ?? c.email ?? c.name}
                   className="rounded-2xl border border-[color:var(--glass-border)] bg-background/40 px-6 py-7"
                 >
-                  <p className="font-display text-2xl text-foreground">{c.name}</p>
+                  {c.name && <p className="font-display text-2xl text-foreground">{c.name}</p>}
                   {c.role && (
                     <p className="mt-1 text-[11px] tracking-[0.3em] uppercase text-muted-foreground">{c.role}</p>
                   )}
-                  {c.phone && <p className="mt-3 text-sm text-foreground/80 tracking-wide">{c.phone}</p>}
+                  {c.phone && <p className={`${c.name ? "mt-3 text-sm" : "font-display text-2xl"} text-foreground/90 tracking-wide`}>{c.phone}</p>}
                   {c.email && <p className="mt-1 text-sm text-foreground/80 break-all">{c.email}</p>}
 
                   <div className="mt-5 flex flex-wrap justify-center gap-2">

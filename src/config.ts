@@ -6,7 +6,7 @@
 
 export interface EnquiryContact {
   /** e.g. "Ada Okafor" */
-  name: string;
+  name?: string;
   /** e.g. "Travel & Accommodation" */
   role?: string;
   /** International format, e.g. "+234 803 000 0000". Shows a "Call" button. */
@@ -83,7 +83,10 @@ export const config = {
    * "contact details coming soon". Example:
    *   { name: "Ada Okafor", role: "Travel & Accommodation", phone: "+234 803 000 0000", whatsapp: true, email: "ada@example.com" },
    */
-  enquiryContacts: [] as EnquiryContact[],
+  enquiryContacts: [
+    { phone: "+234 816 301 9068", whatsapp: true },
+    { phone: "+234 816 624 2339", whatsapp: true },
+  ] as EnquiryContact[],
 
   // ── Pre-wedding photo slideshow ─────────────────────────────────────────────
   /**
@@ -182,11 +185,11 @@ export const config = {
 
   // ── Quote ────────────────────────────────────────────────────────────────────
   /** Displayed in the event details section. Set to "" to hide. */
-  quote: "Before we ever met, God had written our story. Today, two hearts become one home, and we choose each other in every season, for better and for always. Come, raise a glass to a love that was always meant to be." as string,
+  quote: "Our story was written before we were formed. Today, two hearts becoming one home is a reality. Our choice of being together is for every season and forever. Here's a toast to a love that is always meant to be." as string,
   quoteAttribution: "Chidinma & Ebenezer" as string,
 
   // ── SEO / Social ─────────────────────────────────────────────────────────────
-  siteTitle: "Chidinma & Ebenezer | Marriage Ceremony",
+  siteTitle: "Chidinma & Ebenezer 2027",
   siteDescription: "Join us for the marriage ceremony of Chidinma and Ebenezer on January 31, 2027. A celebration of love and faith.",
   // Optional: your handle (for example "@yourhandle") or leave empty.
   twitterHandle: "",

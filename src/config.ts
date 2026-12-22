@@ -69,7 +69,7 @@ export const config = {
 
   // ── Venue ───────────────────────────────────────────────────────────────────
   venueLabel: "Church Service",
-  venueDisplay: "Seventh Day Adventist Church, Mawa Farm, No. 4 Ngozi Avenue off Faulks Road, Aba, Abia State.",
+  venueDisplay: "Seventh Day Adventist Church, Mawa Farm, No. 4 Ngozi Avenue off 125 Faulks Road, Aba, Abia State.",
   venueSubtext: "Solemnization of Holy Matrimony",
 
   receptionLabel: "Reception",

@@ -68,16 +68,17 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
-            className="font-display text-[4.2rem] sm:text-[5.5rem] md:text-[8rem] lg:text-[10.5rem] leading-[0.9] tracking-tight text-dreamy epic-text"
+            className="font-display text-center text-[2.2rem] sm:text-[3.5rem] md:text-[4.5rem] lg:text-[6.25rem] leading-[1.05] tracking-tight epic-text"
           >
-            {config.partner1}
+            <span className="block font-display font-medium uppercase text-lg sm:text-2xl md:text-3xl lg:text-4xl tracking-[0.32em] pl-[0.32em] mb-1 md:mb-2" style={{ color: "hsl(var(--gold))" }}>{config.partner1Surname}</span>
+            <span className="block text-dreamy">{config.partner1GivenNames}</span>
           </motion.h1>
 
           <motion.div
             initial={{ opacity: 0, scale: 0.6, rotate: -8 }}
             animate={{ opacity: 1, scale: 1, rotate: 0 }}
             transition={{ duration: 1.6, delay: 0.4, ease: "easeOut" }}
-            className="font-script text-6xl md:text-8xl lg:text-9xl my-1 md:my-2 leading-none"
+            className="font-script text-5xl md:text-6xl lg:text-7xl my-2 md:my-3 leading-none"
             style={{ color: "hsl(var(--gold))" }}
           >
             {config.conjunction}
@@ -87,9 +88,10 @@ export const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.6, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="font-display text-[4.2rem] sm:text-[5.5rem] md:text-[8rem] lg:text-[10.5rem] leading-[0.95] tracking-tight text-dreamy epic-text"
+            className="font-display text-center text-[2.2rem] sm:text-[3.5rem] md:text-[4.5rem] lg:text-[6.25rem] leading-[1.05] tracking-tight epic-text"
           >
-            {config.partner2}
+            <span className="block font-display font-medium uppercase text-lg sm:text-2xl md:text-3xl lg:text-4xl tracking-[0.32em] pl-[0.32em] mb-1 md:mb-2" style={{ color: "hsl(var(--gold))" }}>{config.partner2Surname}</span>
+            <span className="block text-dreamy">{config.partner2GivenNames}</span>
           </motion.h1>
 
           <motion.p

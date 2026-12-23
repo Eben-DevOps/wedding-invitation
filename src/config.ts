@@ -38,6 +38,11 @@ export const config = {
   // ── Couple ──────────────────────────────────────────────────────────────────
   partner1: "Chidinma",
   partner2: "Ebenezer",
+  /** Full names shown in the hero: surname on top, given names below */
+  partner1Surname: "Alozie",
+  partner1GivenNames: "Chidinma Carol",
+  partner2Surname: "Emelogu",
+  partner2GivenNames: "Ebenezer Ezionyinye",
   /** Short conjunction shown between names (e.g. "et", "&", "and") */
   conjunction: "&",
 
